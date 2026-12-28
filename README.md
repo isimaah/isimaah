@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Isimaah 👋
 
-<!--
-**isimaah/isimaah** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a full-stack developer based in Dar es Salaam, Tanzania, building web systems that help businesses run day to day.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **HR systems:** managing staff and HR work
+- **Recruitment portals:** from job creation to hire
+- **Point-of-sale systems:** for retail shops
+
+## Tools
+
+PHP · Laravel · Blade · Git
